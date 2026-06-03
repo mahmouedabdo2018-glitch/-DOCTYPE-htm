@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شقاوه كيدز - Shaqawa Kids</title>
+    <style>
+        :root {
+            --primary-color: #ff6b6b;
+            --secondary-color: #4ecdc4;
+            --accent-color: #ffe66d;
+            --text-color: #2f3e46;
+            --bg-color: #f7fff7;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* الهيدر والشعار */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #ff8787);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px rounded var(--accent-color);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .logo-container img {
+            max-width: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* الأقسام المشتركة */
+        section {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            border-top: 6px solid var(--secondary-color);
+        }
+
+        section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* المواعيد والخدمات */
+        .grid-services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .service-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        /* جدول الأسعار */
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .price-table th, .price-table td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-table th {
+            background-color: var(--secondary-color);
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        .price-table tr:hover {
+            background-color: #f1fcfb;
+        }
+
+        .offer-badge {
+            background-color: var(--accent-color);
+            color: #333;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        /* التواصل */
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 1.2rem;
+            align-items: center;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-btn:hover {
+            background-color: #128C7E;
+        }
+
+        /* الفوتر */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--text-color);
+            color: white;
+            margin-top: 50px;
+        }
+
+        /* متجاوب مع الموبايل */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 20px; }
+            .price-table th, .price-table td { padding: 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر والشعار -->
+    <header>
+        <div class="logo-container">
+            <!-- تم ربط صورتك هنا كشعار للموقع -->
+            <img src="https://scontent.fcai19-1.fna.fbcdn.net/v/t39.30808-6/700467278_122098625391323669_5467616490298291279_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=A-JMocVBz2gQ7kNvwEkW7Nh&_nc_oc=Adoz1-ASOuZNVsrN3XVcU9z4sq_ZxZVF0I96Kw82wAZD5HQBCUWH2tz3q2F2c_FtN5s&_nc_zt=23&_nc_ht=scontent.fcai19-1.fna&_nc_gid=H4MQ7ac3mIPRV50INgnwCA&_nc_ss=7b2a8&oh=00_Af--LKqc6cudWW5hQLAqJ3Qx2NGrqrCeL6lrOw_ygigurQ&oe=6A259BD6" alt="Shaqawa Kids Logo">
+        </div>
+        <h1>شقاوه كيدز - Shaqawa Kids</h1>
+        <p>المكان الأمثل لتعليم، ترفيه، ورعاية طفلك</p>
+    </header>
+
+    <div class="container">
+
+        <!-- قسم المواعيد والخدمات -->
+        <section id="services">
+            <h2>🧸 خدماتنا ومواعيدنا</h2>
+            <div class="grid-services">
+                <div class="service-card">
+                    <h3>🕒 فترة الحضانة</h3>
+                    <p>نستقبل أطفالكم يومياً من الساعة <strong>7:00 صباحاً</strong> وحتى الساعة <strong>4:00 مساءً</strong> لتوفير بيئة تعليمية وآمنة.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🌙 الاستضافة المسائية</h3>
+                    <p>نوفر خدمة الاستضافة المرنة من الساعة <strong>7:00 صباحاً</strong> وحتى الساعة <strong>1:00 صباحاً</strong> بعد منتصف الليل.</p>
+                </div>
+                <div class="service-card">
+                    <h3>📖 تحفيظ القرآن الكريم</h3>
+                    <p>نهتم بالجانب التربوي والديني من خلال حلقات تحفيظ القرآن الكريم للأطفال بأساليب مبسطة.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🎨 المهارات والأنشطة</h3>
+                    <p>تنمية مهارات الأطفال من خلال الألعاب الترفيهية، الأنشطة المسلية، والتعلم التفاعلي المستمر.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الفعاليات الأسبوعية -->
+        <section id="events" style="border-top-color: var(--accent-color);">
+            <h2>🎉 الأنشطة والمسابقات الأسبوعية</h2>
+            <p>لأن مرح طفلك يهمنا، ننظم في <strong>شقاوه كيدز</strong>:</p>
+            <ul style="margin-right: 20px; margin-top: 10px; font-size: 1.1rem;">
+                <li>🎈 <strong>حفلة أسبوعية:</strong> مليئة بالمرح، الأغاني، والفقرات الممتعة للأطفال.</li>
+                <li>🏆 <strong>مسابقات أسبوعية:</strong> لتشجيع الأطفال وتنمية روح التحدي الإيجابي وتوزيع الجوائز.</li>
+            </ul>
+        </section>
+
+        <!-- قسم الأسعار والاستضافة -->
+        <section id="pricing" style="border-top-color: var(--primary-color);">
+            <h2>💰 أسعار الاستضافة</h2>
+            <p style="margin-bottom: 15px;">نوفر باقات استضافة مرنة وموفرة تضمن راحة بالك ومرح طفلك:</p>
+            
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>عدد الأطفال</th>
+                        <th>سعر الساعة</th>
+                        <th>العروض والمميزات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>طفل واحد</strong></td>
+                        <td>100 جنيه</td>
+                        <td><span class="offer-badge">🎁 احصل على نصف ساعة هدية (مع الساعة الأولى فقط)</span><br>الساعات التالية بـ 100 جنيه فقط للساعة.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>طفلين</strong></td>
+                        <td>160 جنيه / للساعة</td>
+                        <td>خصم خاص للأخوة والأصدقاء</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3 أطفال</strong></td>
+                        <td>230 جنيه / للساعة</td>
+                        <td>التوفير الأكبر للمجموعات والعائلات</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- قسم التواصل -->
+        <section id="contact" style="text-align: center;">
+            <h2>📞 تواصلوا معنا الآن</h2>
+            <p style="margin-bottom: 20px; font-size: 1.1rem;">يسعدنا استقبال استفساراتكم وتسجيل أطفالكم معنا في أي وقت.</p>
+            <div class="contact-info">
+                <p>📱 <strong>رقم الهاتف:</strong> <a href="tel:01555799960" style="color: var(--primary-color); text-decoration: none; font-weight: bold;">01555799960</a></p>
+                <p>📧 <strong>البريد الإلكتروني:</strong> <a href="mailto:shaqawakids@gmail.com" style="color: var(--secondary-color); text-decoration: none;">shaqawakids@gmail.com</a></p>
+                <br>
+                <a href="https://wa.me/201555799960" class="contact-btn" target="_blank">💬 راسلنا عبر الواتساب مباشرة</a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة لموقع شقاوه كيدز - www.sh2awakids.com</p>
+    </footer>
+
+</body>
+</html>
